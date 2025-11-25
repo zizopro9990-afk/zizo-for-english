@@ -1,0 +1,186 @@
+/* تحديد الخطوط الأساسية وإعادة ضبط المتصفح */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    direction: rtl; /* اتجاه الكتابة من اليمين لليسار */
+    text-align: right;
+    background-color: #f7f7f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* الترويسة (Header) */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    color: #58cc02; /* اللون الأخضر المميز */
+    font-size: 1.8em;
+}
+
+.login-button {
+    text-decoration: none;
+    color: #007bff;
+    padding: 8px 15px;
+    border: 1px solid #007bff;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.login-button:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+    padding: 40px 5%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* قسم الأبطال (Hero Section) */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e5f9d6;
+    padding: 50px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+.hero-text h2 {
+    color: #58cc02;
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+}
+
+.start-button {
+    background-color: #58cc02;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.start-button:hover {
+    background-color: #4ac700;
+}
+
+/* قسم الدروس (Lesson Section) */
+.lesson-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.lesson-section h3 {
+    margin-bottom: 20px;
+    color: #58cc02;
+    border-bottom: 2px solid #58cc02;
+    padding-bottom: 10px;
+}
+
+/* أزرار الإجابات (للاختيار من متعدد) */
+.quiz-option {
+    display: block;
+    width: 100%;
+    text-align: right;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.quiz-option:hover {
+    background-color: #f0f0f0;
+    border-color: #58cc02;
+}
+
+.quiz-option.selected {
+    background-color: #d8f1c3;
+    border-color: #58cc02;
+    font-weight: bold;
+}
+
+/* زر التحقق */
+.check-button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: white;
+    background-color: #1cb0f6; /* لون أزرق للتحقق */
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.check-button:disabled {
+    background-color: #b0b0b0;
+    cursor: not-allowed;
+}
+
+.check-button:not(:disabled):hover {
+    background-color: #1a99e0;
+}
+
+/* التغذية الراجعة */
+.feedback {
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    display: none; /* مخفي مبدئيًا */
+}
+
+.feedback.correct {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.feedback.incorrect {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* الأداة المساعدة لإخفاء العناصر */
+.hidden {
+    display: none;
+}
+
+/* تنسيق للصور (احتياطي، إذا وضعت صورة في hero) */
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
